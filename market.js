@@ -138,7 +138,7 @@ function card(p) {
     <button class="fav" data-fav="${p.id}" aria-label="Избранное: ${clean(p.name)}" aria-pressed="${favorites.has(p.id)}">${icon('heart')}</button>
     <div class="price">${money(Math.round(price(p,variant)*100))}</div>
     <h3><button data-product="${p.id}">${clean(p.name)}</button></h3>
-    <div class="pack">${clean(variant)}</div>
+    <button class="pack" data-product="${p.id}" aria-label="Выбрать фасовку: ${clean(p.name)}">${clean(variant)}${p.pricePerKg || options(p).length>1 || p.flavors ? ' <span aria-hidden="true">⌄</span>' : ''}</button>
     ${item && !p.flavors ? stepper(item.qty,'data-add="'+p.id+'"') : `<button class="add" data-add="${p.id}" data-shift="1">＋ ${p.flavors ? 'Выбрать вкус' : 'В корзину'}</button>`}
   </article>`;
 }
@@ -226,7 +226,10 @@ $('rates').onclick = () => {
     '<button class="primary" id="cheeses">Выбрать сыр</button>');
   $('cheeses').onclick=()=>{ sheet.close(); browse('cheese'); };
 };
-function productView(p) {
+function productView(p, index = -1) {
+  const editing = index >= 0;
+  const original = cart[index];
+  const otherItems = cart.filter((_, i) => i !== index);
   const packs = options(p);
   const unit = p.pricePerKg ? money(p.pricePerKg*100)+' / кг' : p.pricePerL ? money(p.pricePerL*100)+' / л' : money(p.pricePerUnit*100);
   const select = list => list.map(v => '<option>'+clean(v)+'</option>').join('');
@@ -240,10 +243,15 @@ function productView(p) {
     <div class="row"><strong>Количество порций</strong>${stepper(1,'data-qty')}</div>
     <p id="saving" class="muted" hidden></p>
     <div class="actions"><button class="primary" id="buy" type="submit"></button></div>
-  </form>`);
+  </form>`, editing ? cartView : null);
   const form=$('productForm');
   const fields=form.elements;
-  let pack=packs[0], qty=1;
+  const [variant, flavor] = (original?.variant || packs[0]).split(' · вкус: ');
+  let pack = packs.includes(variant) ? variant : packs[0];
+  let qty = original?.qty || 1;
+  if (fields.pack) fields.pack.value = pack;
+  if (fields.flavor && flavor) fields.flavor.value = flavor;
+  if (fields.weight && !packs.includes(variant)) fields.weight.value = grams(variant);
   function selected() {
     let variant=fields.weight?.value ? Number(fields.weight.value)+' г' : fields.pack?.value || pack;
     if (fields.flavor) variant+=' · вкус: '+fields.flavor.value;
@@ -251,10 +259,14 @@ function productView(p) {
   }
   function update() {
     const item=selected();
-    const next=quote([...cart,item]);
+    const next=quote([...otherItems,item]);
     const rate=next.lines.at(-1).rate;
     $('buy').disabled=!form.checkValidity();
-    $('buy').textContent=$('buy').disabled ? 'Проверьте вес' : 'Добавить за '+money(next.subtotal-quote(cart).subtotal);
+    const change = next.subtotal - quote(cart).subtotal;
+    let label = 'Добавить за ' + money(change);
+    if (editing) label = 'Сохранить · корзина ' + money(next.subtotal);
+    else if (change <= 0) label = 'Добавить · корзина ' + money(next.subtotal);
+    $('buy').textContent = $('buy').disabled ? 'Проверьте вес' : label;
     $('saving').hidden=!rate;
     $('saving').textContent='Учтена скидка '+rate+'% на весь вес этого сыра';
     form.querySelector('.step span').textContent=qty;
@@ -274,9 +286,14 @@ function productView(p) {
   };
   form.onsubmit=e=>{
     e.preventDefault();
-    merge(cart,selected());
+    const item = selected();
+    if (editing) cart.splice(index, 1);
+    const duplicate = cart.find(i => i.id === item.id && i.variant === item.variant);
+    if (editing && !duplicate) cart.splice(index, 0, item);
+    else merge(cart, item);
     commitCart();
-    sheet.close();
+    if (editing) cartView();
+    else sheet.close();
   };
   update();
 }
@@ -287,13 +304,27 @@ function cartView() {
     return;
   }
   const {lines,subtotal}=quote(cart);
+  const savings = lines.reduce((sum,line) => sum + Math.round(line.base * line.qty * 100) - line.sum, 0);
   const penza=contact.city==='Пенза' && contact.method!=='pickup';
   openSheet('Корзина',`
     ${penza ? '<div class="summary">'+(subtotal>=200000?'Доставка по Пензе бесплатна':'До бесплатной доставки ещё '+money(200000-subtotal))+'<progress max="200000" value="'+Math.min(subtotal,200000)+'"></progress></div>' : ''}
-    <div id="lines">${lines.map((line,i)=>`<div class="line"><div><strong>${clean(line.name)}</strong><p class="muted">${clean(line.variant)}</p><b>${money(line.sum)}</b> ${line.rate ? ' · −'+line.rate+'%' : ''}</div>${stepper(line.qty,'data-index="'+i+'"')}</div>`).join('')}</div>
+    <div id="lines">${lines.map((line,i)=>`<div class="line">
+      <button class="editLine" data-edit="${i}" aria-label="Изменить: ${clean(line.name)}">
+        <span class="thumb">${photo(products.get(line.id))}</span>
+        <span><strong>${clean(line.name)}</strong><span class="editPack">${clean(line.variant)} · Изменить</span>
+        <b>${money(line.sum)}</b> ${line.rate ? '<em>−'+line.rate+'%</em>' : ''}</span>
+      </button>
+      ${stepper(line.qty,'data-index="'+i+'"')}
+    </div>`).join('')}</div>
+    ${savings > 0 ? '<div class="row savedTotal"><span>Ваша экономия</span><b>'+money(savings)+'</b></div>' : ''}
     <div class="row"><span>Товары</span><strong>${money(subtotal)}</strong></div>
     <div class="actions"><button class="primary" id="next">Перейти к оформлению</button></div>`);
   $('lines').onclick=e=>{
+    const edit=e.target.closest('[data-edit]');
+    if (edit) {
+      const i=Number(edit.dataset.edit);
+      return productView(products.get(cart[i].id),i);
+    }
     const btn=e.target.closest('[data-index]');
     if(!btn) return;
     const index=Number(btn.dataset.index);
@@ -314,6 +345,9 @@ function checkout() {
     <label id="addressBox">Адрес доставки<input name="address" autocomplete="street-address" maxlength="250" placeholder="Улица, дом, квартира"></label>
     <label id="pointBox">Точка самовывоза<select name="point"></select><span class="muted" id="hint"></span></label>
     <label>Комментарий<textarea name="comment" maxlength="500" rows="2" placeholder="Пожелания к заказу"></textarea></label>
+    <details class="review"><summary>Состав заказа · ${money(subtotal)}</summary>
+      ${lines.map(line=>`<div class="row"><span>${clean(line.name)} · ${line.qty} × ${clean(line.variant)}</span><b>${money(line.sum)}</b></div>`).join('')}
+    </details>
     <div class="summary" id="totals"></div>
     ${lines.some(i=>products.get(i.id).pricePerKg)?'<p class="muted">Вес и сумму уточним после взвешивания.</p>':''}
     <p class="error" role="alert" id="error" hidden></p>
