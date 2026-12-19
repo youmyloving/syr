@@ -1,0 +1,8 @@
+{
+  "public_host": "shop.example.ru",
+  "storefront_bot_token": "",
+  "operator_ids": "",
+  "order_bot_token": "",
+  "admin_chat_id": "",
+  "notify_enabled": false
+}

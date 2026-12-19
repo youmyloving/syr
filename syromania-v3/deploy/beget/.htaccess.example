@@ -1,0 +1,5 @@
+# Copy as public_html/.htaccess. Match the interpreter used by CronTab.
+PassengerEnabled On
+PassengerPython /ABSOLUTE/PATH/TO/PYTHON3.11
+# There are no app code, secrets or databases in public_html.
+Options -Indexes
