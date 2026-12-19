@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+<defs><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><path d="M0 0v7" stroke="#996b31" stroke-width="1" opacity=".55"/></pattern><pattern id="s" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#a37b3c"/></pattern></defs>
+<g stroke="#9eac7d" opacity=".46"><ellipse cx="273" cy="179" rx="185" ry="44"/><ellipse cx="273" cy="178" rx="177" ry="39"/><path d="M93 184q172 95 360-2"/></g>
+<g stroke-linejoin="round" stroke-width="2">
+<path d="M143 100c13-41 173-61 242-18l-2 64c-29 40-187 51-238 7z" fill="#d2a15a" stroke="#e9c575"/><path d="M143 100c13-41 173-61 242-18l-2 64c-29 40-187 51-238 7z" fill="url(#r)"/>
+<path d="M143 100c8-41 173-63 227-28 9 5 15 10 15 15 1 27-87 52-163 46-47-3-93-11-79-33z" fill="#f6da88" stroke="#d8ae68"/>
+<path d="M156 101c16-29 133-54 196-33 10 3 21 9 23 14M151 115c52 19 132 17 194-4" stroke="#aa8240" opacity=".7"/>
+<ellipse cx="259" cy="95" rx="47" ry="13" transform="rotate(-7 259 95)" stroke="#b48b47" stroke-dasharray="3 3"/>
+<path d="M167 151L277 119l-25 46-92 35z" fill="#f7e3a8" stroke="#ebca84"/>
+<path d="M159 164l118-45-24 47-93 37z" fill="#f5d389" stroke="#ebca84"/>
+<path d="M159 164l118-45 44 26-119 49z" fill="#fbe8b6" stroke="#e5c27c"/><path d="M202 194l119-49-2 34-117 51z" fill="#d9aa62" stroke="#e7c27f"/><path d="M202 194l119-49-2 34-117 51z" fill="url(#r)"/><path d="M159 164l43 30v36l-43-31z" fill="#f7d994" stroke="#e7c27f"/>
+<g fill="#c59a57" stroke="none"><ellipse cx="169" cy="180" rx="3.1" ry="2.2"/><ellipse cx="190" cy="198" rx="4" ry="3"/><ellipse cx="178" cy="202" rx="2.6" ry="2"/><ellipse cx="212" cy="160" rx="6" ry="2"/><ellipse cx="270" cy="142" rx="5" ry="2"/><ellipse cx="238" cy="161" rx="3" ry="1.4"/></g>
+</g>
+<g stroke="#a9b182" stroke-width="2"><path d="M320 221q51-27 90-91M342 206q13-20 1-27M355 197q20-4 30-1M371 180q4-19-4-25M385 164q20 0 28-8M394 151q6-23 0-28"/><path d="M342 205q-8-15 0-25 9 9 0 25m13-8q18 5 27-1-12-5-27 1m16-17q-9-15-5-23 9 7 5 23m15-16q19 1 26-8-14 1-26 8m8-13q-4-19 1-25 5 9-1 25" fill="#868f67"/></g>
+</svg>

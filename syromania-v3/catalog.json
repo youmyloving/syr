@@ -1,0 +1,3184 @@
+{
+ "groups": [
+  {
+   "id": "brined",
+   "title": "Рассольные сыры"
+  },
+  {
+   "id": "soft",
+   "title": "Мягкие сыры"
+  },
+  {
+   "id": "hard",
+   "title": "Твёрдые сыры"
+  },
+  {
+   "id": "rolls",
+   "title": "Сырные рулеты"
+  },
+  {
+   "id": "dairy",
+   "title": "Молочная продукция"
+  },
+  {
+   "id": "sweets",
+   "title": "Сладости"
+  },
+  {
+   "id": "bakery",
+   "title": "Выпечка"
+  }
+ ],
+ "products": [
+  {
+   "id": "mozzarella",
+   "name": "Моцарелла",
+   "group": "brined",
+   "description": "Нити моцареллы в нежной оболочке. Срок хранения: 3–5 суток. Идеальна к салатам.",
+   "img": "/media/mozzarella.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 200000,
+   "options": [
+    {
+     "label": "1 шт (≈200 г)",
+     "grams": 200,
+     "unitKopecks": 40000
+    }
+   ]
+  },
+  {
+   "id": "buratta",
+   "name": "Буратта",
+   "group": "brined",
+   "description": "Мешочек из моцареллы с начинкой из страчателлы. Срок хранения: 3–5 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 210000,
+   "options": [
+    {
+     "label": "1 шт (≈250 г)",
+     "grams": 250,
+     "unitKopecks": 52500
+    }
+   ]
+  },
+  {
+   "id": "stracciatella",
+   "name": "Страчателла",
+   "group": "brined",
+   "description": "Нити моцареллы в сливках. Срок хранения: 5–7 суток.",
+   "img": "/media/stracciatella.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 215000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 43000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 64500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 107500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 215000
+    }
+   ]
+  },
+  {
+   "id": "suluguni",
+   "name": "Сулугуни",
+   "group": "brined",
+   "description": "Умеренно солёный, слоистый и эластичный. Срок хранения: 7 суток.",
+   "img": "/media/suluguni.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 170000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 34000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 170000
+    }
+   ]
+  },
+  {
+   "id": "suluguni-smoked",
+   "name": "Сулугуни копчёный",
+   "group": "brined",
+   "description": "С лёгкой копчёностью, плотная и эластичная структура. Срок хранения: 30 суток.",
+   "img": "/media/suluguni-smoked.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 180000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 180000
+    }
+   ]
+  },
+  {
+   "id": "imeretian",
+   "name": "Имеретинский",
+   "group": "brined",
+   "description": "Прекрасный рассольный сыр, подходит ко всем блюдам. Срок хранения: 7 суток.",
+   "img": "/media/imeretian.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 150000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 150000
+    }
+   ]
+  },
+  {
+   "id": "imeretian-dill-garlic",
+   "name": "Имеретинский с зеленью и чесноком",
+   "group": "brined",
+   "description": "Свежий рассольный сыр с ароматной зеленью и чесноком. Срок хранения: 7 суток.",
+   "img": "/media/imeretian-dill-garlic.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 160000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 32000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 80000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 160000
+    }
+   ]
+  },
+  {
+   "id": "halloumi",
+   "name": "Халлуми (классический)",
+   "group": "brined",
+   "description": "Идеален для жарки на сковороде или гриле — появляется хрустящая корочка. Можно есть и без обжарки. Срок хранения: 7 суток.",
+   "img": "/media/halloumi.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 195000,
+   "options": [
+    {
+     "label": "1 шт (≈250 г)",
+     "grams": 250,
+     "unitKopecks": 48750
+    }
+   ]
+  },
+  {
+   "id": "halloumi-paprika-oregano",
+   "name": "Халлуми с паприкой и орегано",
+   "group": "brined",
+   "description": "Идеален для жарки или без обжарки. Средиземноморские нотки. Срок хранения: 7 суток.",
+   "img": "/media/halloumi-paprika-oregano.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 210000,
+   "options": [
+    {
+     "label": "1 шт (≈250 г)",
+     "grams": 250,
+     "unitKopecks": 52500
+    }
+   ]
+  },
+  {
+   "id": "halloumi-tomato-basil-garlic",
+   "name": "Халлуми томат-базилик-чеснок",
+   "group": "brined",
+   "description": "Идеален для жарки, хрустящая корочка. Можно есть и без обжарки. Срок хранения: 7 суток.",
+   "img": "/media/halloumi-tomato-basil-garlic.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 210000,
+   "options": [
+    {
+     "label": "1 шт (≈250 г)",
+     "grams": 250,
+     "unitKopecks": 52500
+    }
+   ]
+  },
+  {
+   "id": "halloumi-tomato-paprika",
+   "name": "Халлуми с вялеными томатами",
+   "group": "brined",
+   "description": "Идеален для жарки, появляется корочка. Срок хранения: 7 суток.",
+   "img": "/media/halloumi-tomato-paprika.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 210000,
+   "options": [
+    {
+     "label": "1 шт (≈250 г)",
+     "grams": 250,
+     "unitKopecks": 52500
+    }
+   ]
+  },
+  {
+   "id": "kosichka",
+   "name": "Сыр косичка",
+   "group": "brined",
+   "description": "Слегка солёный, подходит ко всему. Срок хранения: 7 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 190000,
+   "options": [
+    {
+     "label": "1 шт (≈200 г)",
+     "grams": 200,
+     "unitKopecks": 38000
+    }
+   ]
+  },
+  {
+   "id": "kosichka-smoked",
+   "name": "Сыр косичка копчёная",
+   "group": "brined",
+   "description": "Холодное копчение, лёгкая солёность. Срок хранения: 30 суток.",
+   "img": "/media/kosichka-smoked.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 200000,
+   "options": [
+    {
+     "label": "1 шт (≈200 г)",
+     "grams": 200,
+     "unitKopecks": 40000
+    }
+   ]
+  },
+  {
+   "id": "spicy-klubok",
+   "name": "Пряные клубочки",
+   "group": "brined",
+   "description": "Нестандартный вкусный сыр, не сильно солёный, нравится всем. Срок хранения: 7 суток.",
+   "img": "/media/spicy-klubok.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 195000,
+   "options": [
+    {
+     "label": "1 шт (≈150 г)",
+     "grams": 150,
+     "unitKopecks": 29250
+    }
+   ]
+  },
+  {
+   "id": "ricotta",
+   "name": "Творожный сыр (рикотта)",
+   "group": "soft",
+   "description": "Нежный сыр, подходит и к бутербродам, и к блюдам. Срок хранения: 7 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 140000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 28000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 70000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 140000
+    }
+   ]
+  },
+  {
+   "id": "ricotta-herbs",
+   "name": "Творожный сыр с зеленью (рикотта)",
+   "group": "soft",
+   "description": "Нежный, свежий, универсальный — лучше попробовать! Срок хранения: 7 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 150000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 150000
+    }
+   ]
+  },
+  {
+   "id": "caciotta",
+   "name": "Качотта",
+   "group": "soft",
+   "description": "Мягкий итальянский сыр. Срок хранения: 7 суток.",
+   "img": "/media/caciotta.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 220000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 44000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 110000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 220000
+    }
+   ]
+  },
+  {
+   "id": "caciotta-fenugreek",
+   "name": "Качотта с пажитником",
+   "group": "soft",
+   "description": "С ореховым привкусом пажитника. Срок хранения: 7 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 225000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 67500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 112500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 225000
+    }
+   ]
+  },
+  {
+   "id": "panir-classic",
+   "name": "Адыгейский сыр (панир) классический",
+   "group": "soft",
+   "description": "Очень нежный, мягкий, молочный вкус. Срок хранения: 7 суток.",
+   "img": "/media/panir-classic.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 145000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 29000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 43500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 72500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 145000
+    }
+   ]
+  },
+  {
+   "id": "panir-herbs",
+   "name": "Адыгейский сыр (панир) с зеленью",
+   "group": "soft",
+   "description": "Лёгкий, свежий, будто глоток прохладной воды в жару. Срок хранения: 7 суток.",
+   "img": "/media/panir-herbs.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 160000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 32000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 80000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 160000
+    }
+   ]
+  },
+  {
+   "id": "panir-spicy",
+   "name": "Адыгейский сыр (панир) со специями",
+   "group": "soft",
+   "description": "Вкус не острый и не перчёный. Очень нежный, ароматный, все специи подобраны в меру. Срок хранения: 7 суток.",
+   "img": "/media/panir-spicy.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 165000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 49500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 82500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 165000
+    }
+   ]
+  },
+  {
+   "id": "panir-smoked",
+   "name": "Адыгейский копчёный (панир)",
+   "group": "soft",
+   "description": "Приятный аромат копчёности, вкус гармоничный, без резкости. Срок хранения: 30 суток.",
+   "img": "/media/panir-smoked.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 170000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 34000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 170000
+    }
+   ]
+  },
+  {
+   "id": "hard-village",
+   "name": "Твёрдый деревенский сыр",
+   "group": "hard",
+   "description": "Твёрдый деревенский сыр готовится из творога с приправами, который обжаривается. Срок хранения: 7 суток.",
+   "img": "/media/hard-village.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 160000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 32000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 80000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 160000
+    }
+   ]
+  },
+  {
+   "id": "hard-smoked",
+   "name": "Твёрдый копчёный сыр",
+   "group": "hard",
+   "description": "Готовится из творога с приправами, обжаривается, затем коптится. Нежный копчёный вкус. Срок хранения: до 30 суток.",
+   "img": "/media/hard-smoked.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 180000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 180000
+    }
+   ]
+  },
+  {
+   "id": "rolls-olives-walnut",
+   "name": "Сырный рулет с маслинами и грецким орехом",
+   "group": "rolls",
+   "description": "Можно подать как закуску к любому столу — домашнему или праздничному. Срок хранения: 7 суток.",
+   "img": "/media/rolls-olives-walnut.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 170000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 34000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 170000
+    }
+   ]
+  },
+  {
+   "id": "rolls-apricot-cedar",
+   "name": "Сырный рулет с курагой и кедровым орехом",
+   "group": "rolls",
+   "description": "Слегка сладковатый благодаря творожному сыру, кураге и орехам. Срок хранения: 7 суток.",
+   "img": "/media/rolls-apricot-cedar.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 170000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 34000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 170000
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "name": "Молоко",
+   "group": "dairy",
+   "description": "Молоко отборное цельное, охлаждённое. Как из детства! Срок хранения: 3–5 суток в холодильнике.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 7500
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 15000
+    }
+   ]
+  },
+  {
+   "id": "milk-topped",
+   "name": "Молоко топлёное",
+   "group": "dairy",
+   "description": "Настоящее цельное топлёное молоко. Имеет густоватую консистенцию, попробовав однажды — уже не разлюбишь! Срок хранения: 5–7 суток в холодильнике.",
+   "img": "/media/milk-topped.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 12500
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 25000
+    }
+   ]
+  },
+  {
+   "id": "yogurt",
+   "name": "Йогурт",
+   "group": "dairy",
+   "description": "Самый настоящий йогурт, приготовленный исключительно из отборного молока и натуральной закваски. Нежный, освежающий вкус с лёгкой кислинкой. Срок хранения: 5 суток в холодильнике.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 13000
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 26000
+    }
+   ]
+  },
+  {
+   "id": "ryazhenka",
+   "name": "Ряженка",
+   "group": "dairy",
+   "description": "Натуральная ряженка из молока. Один из любимых напитков всех детей! Срок хранения: до 5 суток в холодильнике.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 14000
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 28000
+    }
+   ]
+  },
+  {
+   "id": "misti-dahi",
+   "name": "Мистхи-Дахи",
+   "group": "dairy",
+   "description": "Кисломолочный напиток. Срок хранения: 5 суток.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 30000
+    }
+   ]
+  },
+  {
+   "id": "whey",
+   "name": "Сыворотка",
+   "group": "dairy",
+   "description": "Молочный низкокалорийный продукт, получаемый в процессе изготовления творога или сыра. Срок хранения: 3 суток в холодильнике.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 6000
+    }
+   ]
+  },
+  {
+   "id": "cream",
+   "name": "Сливки (33–36%)",
+   "group": "dairy",
+   "description": "Натуральные свежие сливки. Срок хранения: 5 суток в холодильнике. На 3–4 сутки могут стать сметаной.",
+   "img": "/media/cream.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.2 л",
+     "grams": 0,
+     "unitKopecks": 29000
+    },
+    {
+     "label": "0.5 л",
+     "grams": 0,
+     "unitKopecks": 72500
+    },
+    {
+     "label": "1 л",
+     "grams": 0,
+     "unitKopecks": 145000
+    }
+   ]
+  },
+  {
+   "id": "tvorog",
+   "name": "Творог",
+   "group": "dairy",
+   "description": "Творожный нежный вкус. «Зёрнышки» творога именно такие, какими и должны быть. А со сливками — ммм, просто сказка! Срок хранения: 3–5 суток в холодильнике. Отлично переносит заморозку.",
+   "img": "/media/tvorog.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 70000,
+   "options": [
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 17500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 35000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 52500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 70000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 87500
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 122500
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 140000
+    }
+   ]
+  },
+  {
+   "id": "butter",
+   "name": "Сливочное масло (шарик)",
+   "group": "dairy",
+   "description": "Натуральное сливочное масло, как готовила бабушка: из отборного молока, взбивание непастеризованных сливок, всё вручную. Без добавления сахара или соли. Приблизительный вес шарика — 200 г, можно заказать любой вес.",
+   "img": "/media/butter.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 210000,
+   "options": [
+    {
+     "label": "1 шт (≈200 г)",
+     "grams": 200,
+     "unitKopecks": 42000
+    }
+   ]
+  },
+  {
+   "id": "ghee",
+   "name": "Топлёное масло (ГХИ)",
+   "group": "dairy",
+   "description": "Состав: сливочное масло. Жирность ~99%. ГХИ — самое драгоценное, что можно взять из молока. Идеально для жарки. Срок хранения: больше 10 лет.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 290000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 58000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 145000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 290000
+    }
+   ]
+  },
+  {
+   "id": "condensed-milk",
+   "name": "Варёная сгущёнка",
+   "group": "dairy",
+   "description": "Состав: цельное молоко, тростниковый сахар. Натуральная варёная сгущёнка, густая и карамельная. Осторожно — дети очень любят! Срок хранения: 7 суток в холодильнике.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 100000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 20000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 40000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 50000
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 70000
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 80000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 100000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 110000
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 120000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 130000
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 140000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 150000
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 160000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 170000
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 180000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 190000
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 200000
+    }
+   ]
+  },
+  {
+   "id": "tvorozhnaya-massa",
+   "name": "Творожная масса",
+   "group": "dairy",
+   "description": "Творожная масса с изюмом, финиками, черносливом или курагой. Делается из творога, сливок и тростникового сахара. Идеальна для завтрака. Срок хранения: 5 суток в холодильнике.",
+   "img": "/media/tvorozhnaya-massa.webp",
+   "flavors": [
+    "С изюмом",
+    "С финиками",
+    "С черносливом",
+    "С курагой"
+   ],
+   "weightPriced": true,
+   "kgKopecks": 85000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 17000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 25500
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 34000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 42500
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 59500
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 68000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 76500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 93500
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 102000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 110500
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 119000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 127500
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 136000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 144500
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 153000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 161500
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 170000
+    }
+   ]
+  },
+  {
+   "id": "sandesh-orange",
+   "name": "Сандеш апельсиновый",
+   "group": "sweets",
+   "description": "Нежный творожный десерт, в который влюбляются с первого укуса. Состав: цельное молоко, тростниковый сахар, цедра апельсина. Срок хранения: 5 суток в холодильнике.",
+   "img": "/media/sandesh-orange.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (5 шт)",
+     "grams": 0,
+     "unitKopecks": 30000
+    }
+   ]
+  },
+  {
+   "id": "sandesh-walnut",
+   "name": "Сандеш с грецким орехом",
+   "group": "sweets",
+   "description": "Творожный десерт с грецким орехом — тает во рту. Состав: цельное молоко, тростниковый сахар, грецкий орех. Срок хранения: 5 суток.",
+   "img": "/media/sandesh-walnut.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (5 шт)",
+     "grams": 0,
+     "unitKopecks": 30000
+    }
+   ]
+  },
+  {
+   "id": "sandesh-carob",
+   "name": "Сандеш с кэробом",
+   "group": "sweets",
+   "description": "Творожный десерт с шоколадным вкусом благодаря кэробу и кокосовой стружке. Срок хранения: 5 суток.",
+   "img": "/media/sandesh-carob.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (5 шт)",
+     "grams": 0,
+     "unitKopecks": 30000
+    }
+   ]
+  },
+  {
+   "id": "barfi-classic",
+   "name": "Бурфи классический (набор)",
+   "group": "sweets",
+   "description": "Нежный молочный десерт. В наборе 5 шт.",
+   "img": "/media/barfi-classic.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (5 шт)",
+     "grams": 0,
+     "unitKopecks": 35000
+    }
+   ]
+  },
+  {
+   "id": "barfi-hazelnut",
+   "name": "Бурфи с фундуком (набор)",
+   "group": "sweets",
+   "description": "Бурфи с фундуком, 5 шт в наборе.",
+   "img": "/media/barfi-hazelnut.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (5 шт)",
+     "grams": 0,
+     "unitKopecks": 35000
+    }
+   ]
+  },
+  {
+   "id": "barfi-sesame",
+   "name": "Бурфи кунжутный (набор)",
+   "group": "sweets",
+   "description": "Бурфи с кунжутом, 7 шт в наборе.",
+   "img": "/media/barfi-sesame.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 набор (7 шт)",
+     "grams": 0,
+     "unitKopecks": 49000
+    }
+   ]
+  },
+  {
+   "id": "halva",
+   "name": "Халва",
+   "group": "sweets",
+   "description": "Самая настоящая халва, сильно отличается от магазинной. Натуральный состав: тростниковый сахар, вода, семена подсолнечника, сливочное масло. Срок хранения: 14 дней.",
+   "img": "/media/halva.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "0.2 кг",
+     "grams": 200,
+     "unitKopecks": 20000
+    }
+   ]
+  },
+  {
+   "id": "potato-cake-5",
+   "name": "Пирожное «Картошка» (5 шт)",
+   "group": "sweets",
+   "description": "Домашние пирожные «Картошка» из цельнозерновой муки и варёной сгущёнки. В коробке 5 шт.",
+   "img": "/media/potato-cake-5.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "5 шт",
+     "grams": 0,
+     "unitKopecks": 40000
+    }
+   ]
+  },
+  {
+   "id": "potato-cake-2",
+   "name": "Пирожное «Картошка» (2 шт)",
+   "group": "sweets",
+   "description": "Домашние пирожные «Картошка» (2 шт) из цельнозерновой муки и варёной сгущёнки.",
+   "img": "/media/potato-cake-2.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "2 шт",
+     "grams": 0,
+     "unitKopecks": 19000
+    }
+   ]
+  },
+  {
+   "id": "cookies-tvorog",
+   "name": "Печенье творожное",
+   "group": "bakery",
+   "description": "Мягкое домашнее печенье на твороге.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 60000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 12000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 18000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 21000
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 24000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 27000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 39000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 57000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 63000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 69000
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 72000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 78000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 81000
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 84000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 87000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 93000
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 96000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 102000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 108000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 111000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 114000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 117000
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 120000
+    }
+   ]
+  },
+  {
+   "id": "cookies-oat",
+   "name": "Печенье овсяное",
+   "group": "bakery",
+   "description": "Овсяное печенье к чаю.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 60000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 12000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 18000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 21000
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 24000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 27000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 39000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 57000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 63000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 69000
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 72000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 78000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 81000
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 84000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 87000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 93000
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 96000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 102000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 108000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 111000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 114000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 117000
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 120000
+    }
+   ]
+  },
+  {
+   "id": "cookies-nut",
+   "name": "Ореховые пальчики",
+   "group": "bakery",
+   "description": "Печенье с орехами — хрустящие пальчики.",
+   "img": "/media/cookies-nut.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 70000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 14000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 17500
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 21000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 24500
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 28000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 31500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 35000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 38500
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 45500
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 49000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 52500
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 56000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 59500
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 63000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 66500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 70000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 73500
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 77000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 80500
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 84000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 87500
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 91000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 94500
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 98000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 101500
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 108500
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 112000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 115500
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 119000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 122500
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 126000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 129500
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 133000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 136500
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 140000
+    }
+   ]
+  },
+  {
+   "id": "cookies-carob",
+   "name": "Печенье кэробовое",
+   "group": "bakery",
+   "description": "Печенье с кэробом вместо какао.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 60000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 12000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 18000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 21000
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 24000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 27000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 39000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 57000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 63000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 69000
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 72000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 78000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 81000
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 84000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 87000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 93000
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 96000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 102000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 108000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 111000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 114000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 117000
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 120000
+    }
+   ]
+  },
+  {
+   "id": "cookies-sandy",
+   "name": "Печенье песочное",
+   "group": "bakery",
+   "description": "Рассыпчатое песочное печенье.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 60000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 12000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 18000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 21000
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 24000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 27000
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 36000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 39000
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 42000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 48000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 51000
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 54000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 57000
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 63000
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 69000
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 72000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 78000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 81000
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 84000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 87000
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 93000
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 96000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 102000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 105000
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 108000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 111000
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 114000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 117000
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 120000
+    }
+   ]
+  },
+  {
+   "id": "muffin-plain",
+   "name": "Кексы обычные",
+   "group": "bakery",
+   "description": "Домашние кексы.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 50000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 10000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 12500
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 15000
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 17500
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 20000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 22500
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 25000
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 27500
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 30000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 32500
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 35000
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 37500
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 40000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 42500
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 45000
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 47500
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 50000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 52500
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 55000
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 57500
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 60000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 62500
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 65000
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 67500
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 70000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 72500
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 75000
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 77500
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 80000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 82500
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 85000
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 87500
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 90000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 92500
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 95000
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 97500
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 100000
+    }
+   ]
+  },
+  {
+   "id": "muffin-carob",
+   "name": "Кексы с кэробом",
+   "group": "bakery",
+   "description": "Кексы с кэробом.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 55000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 11000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 13750
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 16500
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 19250
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 22000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 24750
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 27500
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 30250
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 35750
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 38500
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 41250
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 44000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 46750
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 49500
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 52250
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 55000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 57750
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 60500
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 63250
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 68750
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 71500
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 74250
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 77000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 79750
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 82500
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 85250
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 88000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 90750
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 93500
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 96250
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 101750
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 104500
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 107250
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 110000
+    }
+   ]
+  },
+  {
+   "id": "muffin-raisin",
+   "name": "Кексы с изюмом",
+   "group": "bakery",
+   "description": "Кексы с изюмом.",
+   "img": "/media/muffin-raisin.webp",
+   "flavors": [],
+   "weightPriced": true,
+   "kgKopecks": 55000,
+   "options": [
+    {
+     "label": "200 г",
+     "grams": 200,
+     "unitKopecks": 11000
+    },
+    {
+     "label": "250 г",
+     "grams": 250,
+     "unitKopecks": 13750
+    },
+    {
+     "label": "300 г",
+     "grams": 300,
+     "unitKopecks": 16500
+    },
+    {
+     "label": "350 г",
+     "grams": 350,
+     "unitKopecks": 19250
+    },
+    {
+     "label": "400 г",
+     "grams": 400,
+     "unitKopecks": 22000
+    },
+    {
+     "label": "450 г",
+     "grams": 450,
+     "unitKopecks": 24750
+    },
+    {
+     "label": "500 г",
+     "grams": 500,
+     "unitKopecks": 27500
+    },
+    {
+     "label": "550 г",
+     "grams": 550,
+     "unitKopecks": 30250
+    },
+    {
+     "label": "600 г",
+     "grams": 600,
+     "unitKopecks": 33000
+    },
+    {
+     "label": "650 г",
+     "grams": 650,
+     "unitKopecks": 35750
+    },
+    {
+     "label": "700 г",
+     "grams": 700,
+     "unitKopecks": 38500
+    },
+    {
+     "label": "750 г",
+     "grams": 750,
+     "unitKopecks": 41250
+    },
+    {
+     "label": "800 г",
+     "grams": 800,
+     "unitKopecks": 44000
+    },
+    {
+     "label": "850 г",
+     "grams": 850,
+     "unitKopecks": 46750
+    },
+    {
+     "label": "900 г",
+     "grams": 900,
+     "unitKopecks": 49500
+    },
+    {
+     "label": "950 г",
+     "grams": 950,
+     "unitKopecks": 52250
+    },
+    {
+     "label": "1000 г",
+     "grams": 1000,
+     "unitKopecks": 55000
+    },
+    {
+     "label": "1050 г",
+     "grams": 1050,
+     "unitKopecks": 57750
+    },
+    {
+     "label": "1100 г",
+     "grams": 1100,
+     "unitKopecks": 60500
+    },
+    {
+     "label": "1150 г",
+     "grams": 1150,
+     "unitKopecks": 63250
+    },
+    {
+     "label": "1200 г",
+     "grams": 1200,
+     "unitKopecks": 66000
+    },
+    {
+     "label": "1250 г",
+     "grams": 1250,
+     "unitKopecks": 68750
+    },
+    {
+     "label": "1300 г",
+     "grams": 1300,
+     "unitKopecks": 71500
+    },
+    {
+     "label": "1350 г",
+     "grams": 1350,
+     "unitKopecks": 74250
+    },
+    {
+     "label": "1400 г",
+     "grams": 1400,
+     "unitKopecks": 77000
+    },
+    {
+     "label": "1450 г",
+     "grams": 1450,
+     "unitKopecks": 79750
+    },
+    {
+     "label": "1500 г",
+     "grams": 1500,
+     "unitKopecks": 82500
+    },
+    {
+     "label": "1550 г",
+     "grams": 1550,
+     "unitKopecks": 85250
+    },
+    {
+     "label": "1600 г",
+     "grams": 1600,
+     "unitKopecks": 88000
+    },
+    {
+     "label": "1650 г",
+     "grams": 1650,
+     "unitKopecks": 90750
+    },
+    {
+     "label": "1700 г",
+     "grams": 1700,
+     "unitKopecks": 93500
+    },
+    {
+     "label": "1750 г",
+     "grams": 1750,
+     "unitKopecks": 96250
+    },
+    {
+     "label": "1800 г",
+     "grams": 1800,
+     "unitKopecks": 99000
+    },
+    {
+     "label": "1850 г",
+     "grams": 1850,
+     "unitKopecks": 101750
+    },
+    {
+     "label": "1900 г",
+     "grams": 1900,
+     "unitKopecks": 104500
+    },
+    {
+     "label": "1950 г",
+     "grams": 1950,
+     "unitKopecks": 107250
+    },
+    {
+     "label": "2000 г",
+     "grams": 2000,
+     "unitKopecks": 110000
+    }
+   ]
+  },
+  {
+   "id": "casserole-plain",
+   "name": "Творожная запеканка",
+   "group": "bakery",
+   "description": "Домашняя творожная запеканка без добавок.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 шт",
+     "grams": 0,
+     "unitKopecks": 26000
+    }
+   ]
+  },
+  {
+   "id": "casserole-raisin",
+   "name": "Творожная запеканка с изюмом",
+   "group": "bakery",
+   "description": "Запеканка с изюмом.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 шт",
+     "grams": 0,
+     "unitKopecks": 26000
+    }
+   ]
+  },
+  {
+   "id": "crazy-cake",
+   "name": "Сумасшедший пирог",
+   "group": "bakery",
+   "description": "Домашний пирог к чаю.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 шт",
+     "grams": 0,
+     "unitKopecks": 60000
+    }
+   ]
+  },
+  {
+   "id": "coconut-kuchen-1kg",
+   "name": "Кокосовый пирог 1 кг",
+   "group": "bakery",
+   "description": "Кокосовый пирог (форма ~1 кг).",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 торт (1 кг)",
+     "grams": 1000,
+     "unitKopecks": 180000
+    }
+   ]
+  },
+  {
+   "id": "coconut-kuchen-05kg",
+   "name": "Кокосовый пирог 0.5 кг",
+   "group": "bakery",
+   "description": "Кокосовый пирог (форма ~0.5 кг).",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 торт (0.5 кг)",
+     "grams": 500,
+     "unitKopecks": 100000
+    }
+   ]
+  },
+  {
+   "id": "napoleon-1kg",
+   "name": "Торт «Наполеон» 1 кг",
+   "group": "bakery",
+   "description": "Классический Наполеон (около 1 кг).",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 торт (1 кг)",
+     "grams": 1000,
+     "unitKopecks": 130000
+    }
+   ]
+  },
+  {
+   "id": "napoleon-05kg",
+   "name": "Торт «Наполеон» 0.5 кг",
+   "group": "bakery",
+   "description": "Классический Наполеон (около 0.5 кг).",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 торт (0.5 кг)",
+     "grams": 500,
+     "unitKopecks": 75000
+    }
+   ]
+  },
+  {
+   "id": "apple-pie",
+   "name": "Яблочный пирог",
+   "group": "bakery",
+   "description": "Домашний яблочный пирог.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "1 пирог",
+     "grams": 0,
+     "unitKopecks": 56000
+    }
+   ]
+  },
+  {
+   "id": "bliny-10",
+   "name": "Блины (10 шт)",
+   "group": "bakery",
+   "description": "Тонкие блинчики, 10 шт.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "10 шт",
+     "grams": 0,
+     "unitKopecks": 33000
+    }
+   ]
+  },
+  {
+   "id": "bliny-5",
+   "name": "Блины (5 шт)",
+   "group": "bakery",
+   "description": "Тонкие блинчики, 5 шт.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "5 шт",
+     "grams": 0,
+     "unitKopecks": 22000
+    }
+   ]
+  },
+  {
+   "id": "bliny-tvorog-5",
+   "name": "Блины с творогом/изюмом (5 шт)",
+   "group": "bakery",
+   "description": "Блины с начинкой из творога или творога с изюмом.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "5 шт",
+     "grams": 0,
+     "unitKopecks": 30000
+    }
+   ]
+  },
+  {
+   "id": "syrniki-10",
+   "name": "Сырники (10 шт)",
+   "group": "bakery",
+   "description": "Домашние сырники, 10 шт.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "10 шт",
+     "grams": 0,
+     "unitKopecks": 52000
+    }
+   ]
+  },
+  {
+   "id": "syrniki-5",
+   "name": "Сырники (5 шт)",
+   "group": "bakery",
+   "description": "Домашние сырники, 5 шт.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "5 шт",
+     "grams": 0,
+     "unitKopecks": 28000
+    }
+   ]
+  },
+  {
+   "id": "chapati-10",
+   "name": "Чапати (10 шт)",
+   "group": "bakery",
+   "description": "Состав: мука пшеничная высшего сорта, ржаная мука, вода, соль, сливочное масло. Срок хранения: 2 суток в холодильнике.",
+   "img": "/media/chapati-10.webp",
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "10 шт",
+     "grams": 0,
+     "unitKopecks": 27000
+    }
+   ]
+  },
+  {
+   "id": "chapati-wholewheat-10",
+   "name": "Чапати цельнозерновые (10 шт)",
+   "group": "bakery",
+   "description": "Чапати из цельнозерновой муки.",
+   "img": null,
+   "flavors": [],
+   "weightPriced": false,
+   "kgKopecks": null,
+   "options": [
+    {
+     "label": "10 шт",
+     "grams": 0,
+     "unitKopecks": 32000
+    }
+   ]
+  }
+ ]
+}

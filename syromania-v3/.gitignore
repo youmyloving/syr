@@ -1,0 +1,8 @@
+var/
+*.sqlite*
+.env*
+!.env.example
+__pycache__/
+.venv*/
+test-results/
+*.log

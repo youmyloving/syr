@@ -1,0 +1,32 @@
+# Создаёт отдельный ПЛАТНЫЙ сервис и постоянный диск при применении.
+# Не применять без выбора тарифа и отдельного тестового бота.
+services:
+  - type: web
+    name: syromania-staging
+    runtime: python
+    plan: starter
+    numInstances: 1
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python production.py
+    healthCheckPath: /healthz
+    disk:
+      name: shop-orders
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: APP_MODE
+        value: telegram
+      - key: DATA_DIR
+        value: /var/data/syromania
+      - key: HOST
+        value: 0.0.0.0
+      - key: STOREFRONT_BOT_TOKEN
+        sync: false
+      - key: ORDER_BOT_TOKEN
+        sync: false
+      - key: ADMIN_CHAT_ID
+        sync: false
+      - key: OPERATOR_IDS
+        sync: false
+      - key: NOTIFY_ENABLED
+        value: "1"
