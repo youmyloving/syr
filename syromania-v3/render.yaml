@@ -1,9 +1,11 @@
 # Создаёт отдельный ПЛАТНЫЙ сервис и постоянный диск при применении.
 # Не применять без выбора тарифа и отдельного тестового бота.
+# В Render: ветка syromania-v3-staging, Blueprint Path: syromania-v3/render.yaml.
 services:
   - type: web
     name: syromania-staging
     runtime: python
+    rootDir: syromania-v3
     plan: starter
     numInstances: 1
     buildCommand: python -m pip install -r requirements.txt
